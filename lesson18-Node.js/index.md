@@ -2,13 +2,13 @@
 domain: Node.js 与后端
 title: Node.js
 stage: advanced
-status: outline
-description: 用服务端 JavaScript 构建 Web 服务、工具、任务和运行时能力
+status: complete
+description: 用服务端 JavaScript 构建 Web 服务、工具、任务和可观测的运行时能力
 ---
 
 # Lesson 18 · Node.js
 
-本课覆盖 Node.js 运行时、异步 I/O、流、模块、Web 服务和进程管理，为 BFF、CLI 和全栈开发建立基础。
+本课覆盖 Node.js 运行时、异步 I/O、流、模块、Web 服务和进程管理，为 BFF、CLI 和全栈开发建立基础。它强调单进程并发、取消与背压边界，不把异步 API 误解为无限并行。
 
 ## 知识大纲
 
@@ -31,9 +31,15 @@ description: 用服务端 JavaScript 构建 Web 服务、工具、任务和运�
 
 ## 适合层级
 
-- 前端掌握基础服务和脚本即可；全栈与 Agent 工程师需要熟练流、并发、错误、日志和服务运行。
+- 前端开发者：这是基础，必掌握。能够编写文件脚本和有健康检查、错误处理的基础 HTTP 服务。
+- 全栈与 Agent 工程师：需要掌握 Stream、并发、取消、日志和服务运行边界。
 
 ## 课程边界
 
-- API 设计、数据库和分布式系统分别在后续课程展开。
+- API 资源建模、数据库和分布式系统分别在后续课程展开；本课聚焦 Node.js 运行时与服务实现能力。
+- 浏览器 JavaScript 的语言基础在 [Lesson 04](../lesson04-JavaScript/index.md) 展开，构建与包管理在 [Lesson 09](../lesson09-模块与包管理/index.md) 和 [Lesson 12](../lesson12-构建工具与编译/index.md) 展开。
 
+## 延伸方向
+
+- [Lesson 19 · API 设计与后端基础](../lesson19-API设计与后端基础/index.md)：将 HTTP 服务延展为资源、权限和 BFF 设计。
+- [Lesson 24 · DevOps 云与可观测性](../lesson24-DevOps云与可观测性/index.md)：将进程、日志和服务指标接入生产交付。

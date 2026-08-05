@@ -2,13 +2,13 @@
 domain: 数据库与 API
 title: 数据库与缓存
 stage: advanced
-status: outline
-description: 从数据建模、SQL、事务和索引走向缓存与数据生命周期
+status: complete
+description: 从数据建模、SQL、事务和索引走向缓存、一致性与数据生命周期
 ---
 
 # Lesson 20 · 数据库与缓存
 
-本课覆盖关系型数据库核心能力，以 PostgreSQL 和 SQLite 为代表，并补充文档数据库、Redis、迁移和备份。
+本课覆盖关系型数据库核心能力，以 PostgreSQL 和 SQLite 为代表，并补充文档数据库、Redis、迁移和备份。数据库选型从数据访问模式、正确性、运维与恢复需求出发，而不是按产品流行度决定。
 
 ## 知识大纲
 
@@ -32,9 +32,15 @@ description: 从数据建模、SQL、事务和索引走向缓存与数据生命�
 
 ## 适合层级
 
-- 前端了解数据模型和基本 SQL 即可；全栈与 Agent 工程师需要掌握索引、事务、PostgreSQL 和缓存。
+- 前端开发者：这是基础，必掌握。能够理解数据模型、基本 SQL、分页和缓存对接口体验的影响。
+- 全栈与 Agent 工程师：需要掌握索引、事务、PostgreSQL、缓存一致性和可恢复的数据运维。
 
 ## 课程边界
 
-- 分布式一致性、流处理和向量检索在后续课程展开。
+- 分布式一致性、流处理和向量检索在后续课程展开；本课聚焦单个数据系统与应用缓存的基础边界。
+- API 契约和资源设计在 [Lesson 19](../lesson19-API设计与后端基础/index.md) 展开，系统级复制和分区在 [Lesson 26](../lesson26-系统设计与分布式系统/index.md) 展开。
 
+## 延伸方向
+
+- [Lesson 30 · RAG](../lesson30-RAG/index.md)：从关系型查询延展到向量检索和检索质量。
+- [Lesson 24 · DevOps 云与可观测性](../lesson24-DevOps云与可观测性/index.md)：把备份、恢复演练和数据服务指标纳入生产运维。

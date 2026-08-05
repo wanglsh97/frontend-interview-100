@@ -3,12 +3,12 @@ domain: 图形、音视频与可视化
 title: 图形、3D 与音视频
 stage: advanced
 status: outline
-description: 理解浏览器图形管线、3D 渲染、媒体处理和实时通信
+description: 理解浏览器图形管线、3D 渲染、媒体处理、性能和实时通信
 ---
 
 # Lesson 22 · 图形、3D 与音视频
 
-本课覆盖 Canvas、WebGL、WebGPU、Three.js、图片、音频、视频、WebCodecs 和 WebRTC，为互动内容和高性能媒体应用建立地图。
+本课覆盖 Canvas、WebGL、WebGPU、Three.js、图片、音频、视频、WebCodecs 和 WebRTC，为互动内容和高性能媒体应用建立地图。能力可用性因浏览器、设备、编解码器和权限而异，必须以降级路径和真实设备验证为前提。
 
 ## 知识大纲
 
@@ -32,9 +32,15 @@ description: 理解浏览器图形管线、3D 渲染、媒体处理和实时通�
 
 ## 适合层级
 
-- 普通前端了解 Canvas 和媒体元素即可；可视化、游戏、互动和音视频工程师需要深入 GPU 与媒体链路。
+- 前端开发者：这是基础，必掌握。能够正确使用 Canvas、图片和媒体元素，并理解格式、性能和用户权限边界。
+- 图形、互动与音视频工程师：需要深入 GPU、编解码、WebRTC、设备兼容与媒体性能。
 
 ## 课程边界
 
-- 数据表达放在可视化课程，Rust/WASM 加速放在深入课程。
+- 数据表达放在 [Lesson 21](../lesson21-数据可视化/index.md)，Rust/WASM 加速放在 [Lesson 27](../lesson27-Rust-WASM与高性能计算/index.md)。
+- 本课不替代数字信号处理、3D 美术资产制作或媒体服务端转码运维。
 
+## 延伸方向
+
+- [Lesson 15 · Web 性能](../lesson15-Web性能/index.md)：优化图片、解码、主线程与交付路径。
+- [Lesson 23 · 跨端与桌面应用](../lesson23-跨端与桌面应用/index.md)：在移动端和桌面容器中处理硬件、权限与媒体差异。

@@ -2,13 +2,13 @@
 domain: 数据库与 API
 title: API 设计与后端基础
 stage: advanced
-status: outline
-description: 设计稳定、安全、可演进的服务接口和前后端边界
+status: complete
+description: 设计稳定、安全、可观测且可演进的服务接口和前后端边界
 ---
 
 # Lesson 19 · API 设计与后端基础
 
-本课覆盖 REST、GraphQL、RPC、验证、错误、分页、幂等、权限和 BFF，重点是让接口契约长期可维护。
+本课覆盖 REST、GraphQL、RPC、验证、错误、分页、幂等、权限和 BFF，重点是让接口契约长期可维护。协议形式是手段，资源语义、权限边界、失败模型与演进策略才是共同基础。
 
 ## 知识大纲
 
@@ -31,9 +31,15 @@ description: 设计稳定、安全、可演进的服务接口和前后端边界
 
 ## 适合层级
 
-- 中级前端应理解接口契约和错误模型；全栈与 Agent 工程师需要能设计权限、幂等、流式和网关能力。
+- 前端开发者：这是基础，必掌握。能够消费有明确契约、错误和分页语义的 API。
+- 全栈与 Agent 工程师：需要能设计授权、幂等、流式、网关与跨服务接口边界。
 
 ## 课程边界
 
-- 身份协议、数据库实现和分布式消息在其他课程深入。
+- 身份协议、数据库实现和分布式消息分别在 [Lesson 16](../lesson16-Web安全与身份/index.md)、[Lesson 20](../lesson20-数据库与缓存/index.md) 与 [Lesson 26](../lesson26-系统设计与分布式系统/index.md) 深入。
+- 本课不展开具体框架路由实现，Node 运行时能力在 [Lesson 18](../lesson18-Node.js/index.md) 处理。
 
+## 延伸方向
+
+- [Lesson 14 · 状态管理与数据流](../lesson14-状态管理与数据流/index.md)：将服务端状态、缓存与错误状态落到客户端体验。
+- [Lesson 24 · DevOps 云与可观测性](../lesson24-DevOps云与可观测性/index.md)：将网关、限流与接口指标接入生产体系。
