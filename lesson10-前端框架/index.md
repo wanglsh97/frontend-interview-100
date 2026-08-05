@@ -2,21 +2,28 @@
 domain: 框架与状态管理
 title: 前端框架
 stage: foundation
-status: outline
+status: complete
 description: 建立组件、响应式、渲染和元框架的统一选择框架
 ---
 
 # Lesson 10 · 前端框架
 
-本课不要求同时精通所有框架，而是先建立组件、状态、渲染和路由的共同模型，再选择一个主流生态深入。
+本课不要求同时精通所有框架，而是先建立组件、状态、渲染和路由的共同模型，再选择一个主流生态深入。框架 API 会变化，课程优先保留稳定的设计约束和可迁移能力。
 
 ## 知识大纲
 
-- 声明式 UI、组件、组合、生命周期和副作用
-- React、Vue、Angular、Svelte 的核心模型与生态
-- 路由、表单、数据请求、错误边界和代码分割
-- Next.js、Nuxt 等元框架的渲染与全栈能力
-- 框架选型、迁移、版本升级和长期维护
+- 共同模型
+  - Declarative UI、Component、Props、State、Derived State、Effect、Render、Commit 与 Identity
+  - Composition、Lifecycle、Error Boundary、Accessibility、Testing 与性能边界
+- 框架生态
+  - React：Function Component、Hooks、Concurrent Rendering、Server Components 与生态约定
+  - Vue：Reactivity、Composition API、Template、SFC、Transition 与生态约定
+  - Angular/Svelte：编译、DI、Signals、Template、团队结构与适用边界
+- 应用与元框架
+  - Router、Form、Data Loading、Cache、Error、Code Splitting、SSR/CSR/SSG/Streaming
+  - Next.js/Nuxt 的 Server/Client Boundary、Route Convention、部署和全栈风险
+- 决策与演进
+  - 选型指标、升级、渐进迁移、Design System、依赖治理和长期维护
 
 ## 文档地图
 
@@ -30,9 +37,14 @@ description: 建立组件、响应式、渲染和元框架的统一选择框架
 
 ## 适合层级
 
-- 初级前端掌握 React、Vue 等主流框架中的一项即可；中高级前端需要理解共同原理、生态边界和迁移成本。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 状态架构、构建原理和框架内部机制在后续课程展开。
 
+## 延伸方向
+
+- [Lesson 14 · 状态管理与数据流](../lesson14-状态管理与数据流/index.md)：继续处理客户端状态、服务端状态和复杂流程。
+- [Lesson 12 · 构建工具与编译](../lesson12-构建工具与编译/index.md)：理解框架编译、Bundle 与代码分割。
+- [Lesson 25 · 前端架构与大型应用](../lesson25-前端架构与大型应用/index.md)：将框架能力放进大型应用边界与演进策略。

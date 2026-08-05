@@ -2,21 +2,25 @@
 domain: 工程化与质量
 title: 模块与包管理
 stage: foundation
-status: outline
+status: complete
 description: 理解 JavaScript 模块、依赖解析、版本和包发布生态
 ---
 
 # Lesson 09 · 模块与包管理
 
-本课连接代码模块化与 npm 生态，覆盖 package.json、依赖类型、锁文件、包管理器和库发布。
+本课连接 JavaScript Module System 与 npm 生态，覆盖 Resolution、Package Contract、版本、安装、发布和供应链治理。
 
 ## 知识大纲
 
-- ESM、CommonJS、模块解析和条件导出
-- package.json、依赖类型、语义化版本和锁文件
-- npm、Yarn、pnpm 的安装模型和 workspace
-- 包发布、类型、入口、产物和兼容性
-- 依赖升级、供应链风险和许可证
+- Module 与 Resolution
+  - ESM、CommonJS、Static/Dynamic Import、Interop、Module Cache 与 Runtime 边界
+  - Specifier、Node Resolution、`exports`、`imports`、Conditional Export、Import Map 与 Deep Import
+- Package 与安装
+  - `package.json`、`type`、`main`、`module`、`types`、Dependency Type、Peer Dependency 与 Script
+  - SemVer、Range、Lockfile、Integrity、Registry、npm/Yarn/pnpm、Cache 与 Workspace
+- 发布与治理
+  - Library Public API、Dual Package、Type Declaration、Build Artifact、Publish、Deprecation 与迁移
+  - Upgrade、Audit、Provenance、License、SBOM、维护者与供应链风险
 
 ## 文档地图
 
@@ -30,9 +34,14 @@ description: 理解 JavaScript 模块、依赖解析、版本和包发布生态
 
 ## 适合层级
 
-- 初级前端掌握 npm 和 package.json 即可；库作者与工程化方向需要深入模块解析、发布和依赖治理。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 打包优化和 Monorepo 任务编排分别放在构建与工程化课程。
 
+## 延伸方向
+
+- [Lesson 04 · JavaScript](../lesson04-JavaScript/index.md)：理解 ESM 的语言层语义与 Module Graph。
+- [Lesson 11 · 前端工程化](../lesson11-前端工程化/index.md)：继续处理项目结构、Workspace 和依赖治理。
+- [Lesson 12 · 构建工具与编译](../lesson12-构建工具与编译/index.md)：将 Package Entry 与构建产物、代码分割连接起来。

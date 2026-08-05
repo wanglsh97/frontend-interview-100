@@ -2,21 +2,25 @@
 domain: 工程化与质量
 title: 构建工具与编译
 stage: advanced
-status: outline
+status: complete
 description: 理解模块图、转换、打包、分包和现代前端工具链
 ---
 
 # Lesson 12 · 构建工具与编译
 
-本课从构建流水线和模块图出发，比较 Vite、Webpack、Rspack、Rollup、Rolldown、esbuild 和 Babel 等工具的职责。
+本课从构建流水线和 Module Graph 出发，比较 Vite、Webpack、Rspack、Rollup、Rolldown、esbuild、SWC、Oxc 和 Babel 的职责。工具会演进，课程优先解释输入、输出、缓存、兼容性与诊断的稳定模型。
 
 ## 知识大纲
 
-- 解析、转换、模块图、Chunk 图和产物生成
-- 开发服务器、HMR、按需编译和增量缓存
-- 打包、Tree Shaking、代码分割和资源处理
-- 转译、兼容目标、polyfill 和 Source Map
-- Rust/Go 工具链、插件生态和迁移策略
+- 构建模型
+  - Resolve、Parse、Transform、Module Graph、Bundle、Chunk Graph、Asset、Emit 与 Plugin Hook
+  - Development/Production Mode、Cache、Incremental Build、Determinism 与 Build Artifact
+- Dev 与生态工具
+  - Dev Server、Native ESM、Dependency Pre-bundle、HMR、Proxy、SSR 与开发/生产差异
+  - Vite、Webpack/Rspack、Rollup/Rolldown、esbuild/SWC/Oxc 的职责、插件协议和迁移边界
+- 交付与优化
+  - Target、Syntax Transform、Polyfill、Browserslist、JSX、CSS/Asset、Source Map 与可调试性
+  - Side Effect、Tree Shaking、Dynamic Import、Chunk、Preload、Bundle Budget、分析与回归
 
 ## 文档地图
 
@@ -31,9 +35,14 @@ description: 理解模块图、转换、打包、分包和现代前端工具链
 
 ## 适合层级
 
-- 业务前端会配置 Vite 等主流工具即可；工程化和基础设施方向需要理解模块图、插件和性能诊断。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 包管理、工程规范和运行时性能分别在其他课程展开。
 
+## 延伸方向
+
+- [Lesson 09 · 模块与包管理](../lesson09-模块与包管理/index.md)：理解 Package Entry、Resolution 和依赖安装。
+- [Lesson 11 · 前端工程化](../lesson11-前端工程化/index.md)：将构建放入项目边界、缓存和研发效能系统。
+- [Lesson 15 · Web 性能](../lesson15-Web性能/index.md)：把 Bundle、Resource Loading 与真实用户性能连接起来。

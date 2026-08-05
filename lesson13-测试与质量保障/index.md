@@ -2,21 +2,25 @@
 domain: 工程化与质量
 title: 测试与质量保障
 stage: advanced
-status: outline
+status: complete
 description: 用分层测试、自动检查和可诊断失败保护软件行为
 ---
 
 # Lesson 13 · 测试与质量保障
 
-本课从风险和用户行为出发组织测试，而不是追求覆盖率数字，覆盖单元、组件、集成、端到端和视觉验证。
+本课从风险和用户行为出发组织测试，而不是追求覆盖率数字。测试提供行为证据，但不能替代生产监控、安全审查或人工产品判断。
 
 ## 知识大纲
 
-- 测试策略、测试金字塔与关键风险
-- 单元、组件、集成和端到端测试
-- Mock、Fixture、时间、网络和数据隔离
-- 视觉回归、契约测试和可访问性自动检查
-- 覆盖率、Flaky Test、失败诊断和 CI 反馈
+- 风险与策略
+  - Behavior、Risk、Cost、Feedback Loop、Test Pyramid/Testing Trophy、Boundary 与测试层级
+  - Happy Path、Error Path、Regression、Contract、Mutation 与可观测失败
+- 测试实现
+  - Unit、Component、Integration、E2E、Browser/Device、Testability 与可访问查询
+  - Mock、Spy、Stub、Fake、Fixture、Factory、Clock、Network、Database 与隔离策略
+- 专项与治理
+  - Visual Regression、Contract、Accessibility、Performance Smoke 与手工探索边界
+  - Coverage、Flaky、Quarantine、Retry、Failure Artifact、CI Sharding、质量门禁与指标
 
 ## 文档地图
 
@@ -30,9 +34,14 @@ description: 用分层测试、自动检查和可诊断失败保护软件行为
 
 ## 适合层级
 
-- 初级前端掌握单元与组件测试即可；中高级和全栈工程师需要建立跨层测试策略和 CI 质量闭环。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 生产监控和故障响应放在可观测性与可靠性内容中。
 
+## 延伸方向
+
+- [Lesson 11 · 前端工程化](../lesson11-前端工程化/index.md)：将测试接入本地反馈、CI、缓存和研发效能。
+- [Lesson 17 · 可访问性、国际化与设计系统](../lesson17-可访问性国际化与设计系统/index.md)：深入可访问性与设计契约。
+- [Lesson 24 · DevOps 云与可观测性](../lesson24-DevOps云与可观测性/index.md)：将测试证据与发布、监控、告警和故障响应连接起来。

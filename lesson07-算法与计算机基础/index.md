@@ -2,21 +2,27 @@
 domain: 算法与计算机基础
 title: 算法与计算机基础
 stage: foundation
-status: outline
+status: complete
 description: 建立复杂度、数据结构、算法模式和程序运行基础
 ---
 
 # Lesson 07 · 算法与计算机基础
 
-本课覆盖前端开发和面试常用的计算机基础，目标是能选择合适数据结构、分析成本并理解程序如何使用 CPU 与内存。
+本课覆盖前端开发常用的计算机基础，目标是能选择合适数据结构、分析成本并理解程序如何使用 CPU、内存和操作系统资源；它不是刷题答案集。
 
 ## 知识大纲
 
-- 时间与空间复杂度、递归和迭代
-- 数组、链表、栈、队列、哈希、树和图
-- 排序、查找、遍历、分治、贪心和动态规划
-- 位运算、编码、浮点数和内存表示
-- 进程、线程、调度、文件与基本操作系统概念
+- 分析与建模
+  - Input Size、Time/Space Complexity、Amortized Analysis、递归与迭代
+- 数据结构
+  - Array、Linked List、Stack、Queue、Deque、Hash Table
+  - Tree、Heap、Trie、Graph、Traversal 与适用边界
+- 算法模式
+  - Sorting、Searching、BFS、DFS、Divide and Conquer、Greedy、Dynamic Programming
+  - 正确性、不变量、边界条件、时间-空间权衡与真实数据规模
+- 运行基础
+  - Binary、Unicode、Floating Point、Bit Operation、Memory、GC、Reference
+  - Process、Thread、Scheduling、Virtual Memory、File、I/O 与同步原语
 
 ## 文档地图
 
@@ -30,9 +36,14 @@ description: 建立复杂度、数据结构、算法模式和程序运行基础
 
 ## 适合层级
 
-- 初级前端掌握复杂度和常见数据结构即可；全栈、图形与基础设施方向需要更深入理解内存、并发和算法权衡。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 不以刷题为目标，算法只覆盖工程理解和常见面试所需的知识模式。
 
+## 延伸方向
+
+- [Lesson 04 · JavaScript](../lesson04-JavaScript/index.md)：将内存、对象引用和异步模型连接到实际 Runtime。
+- [Lesson 18 · Node.js](../lesson18-Node.js/index.md)：继续理解服务端事件循环、Stream 与进程模型。
+- [Lesson 26 · 系统设计与分布式系统](../lesson26-系统设计与分布式系统/index.md)：把算法与资源模型用于容量、一致性和可靠性设计。

@@ -2,22 +2,29 @@
 domain: JavaScript 与 TypeScript
 title: JavaScript
 stage: foundation
-status: outline
+status: complete
 description: 建立 JavaScript 语言、对象模型、异步和模块系统的系统认知
 ---
 
 # Lesson 04 · JavaScript
 
-本课覆盖日常前端与 Node.js 共同依赖的 JavaScript 语言基础，强调语言行为、可维护写法和运行时边界。
+本课覆盖前端与 Node.js 共同依赖的 JavaScript 语言模型：先理解值、作用域和对象，再进入异步、模块、调试与语言演进。浏览器 DOM、Web API 和 TypeScript 类型系统不在本课展开。
 
 ## 知识大纲
 
-- 类型、值、相等、类型转换和表达式
-- 作用域、闭包、执行上下文和 this
-- 对象、原型、类、属性描述符和集合
-- 函数、迭代器、生成器和函数式组合
-- Promise、async/await、事件循环和并发控制
-- 模块、错误处理、元编程和语言新特性
+- 语言运行模型
+  - Primitive、Reference、Equality、Coercion、Expression 与严格模式
+  - Lexical Scope、Closure、Execution Context、`this`、Call Stack 与内存边界
+- 数据与抽象
+  - Object、Prototype、Class、Property Descriptor、`Map`、`Set` 与 Weak Collection
+  - Function、Higher-order Function、Iterator、Generator、Iterable 与函数式组合
+- 异步与模块
+  - Promise、`async`/`await`、Error Propagation、Cancellation 边界与并发组合
+  - Event Loop、Task、Microtask、Rendering 与长任务
+  - ESM、Dynamic Import、Module Resolution、Circular Dependency 与代码分割
+- 维护与演进
+  - Error Boundary、Stack、Source Map、Breakpoint 与运行时诊断
+  - `Symbol`、`Proxy`、`Reflect`、Iterator Protocol 与 TC39 Proposal 成熟度
 
 ## 文档地图
 
@@ -34,9 +41,14 @@ description: 建立 JavaScript 语言、对象模型、异步和模块系统的�
 
 ## 适合层级
 
-- 所有前端和全栈工程师都应掌握本课；深入程度随框架、性能和服务端职责增加。
+- 这是基础，必掌握。
 
 ## 课程边界
 
-- TypeScript 类型系统、浏览器宿主环境和引擎优化分别在独立课程展开。
+- TypeScript 类型系统、浏览器宿主环境、引擎优化和 Worker 分别在独立课程展开。
 
+## 延伸方向
+
+- [Lesson 05 · TypeScript](../lesson05-TypeScript/index.md)：在 JavaScript 运行时模型之上建立静态类型设计。
+- [Lesson 06 · 浏览器与 Web API](../lesson06-浏览器与WebAPI/index.md)：学习 DOM、事件、Web API、渲染与页面生命周期。
+- [Lesson 11 · 前端工程化](../lesson11-前端工程化/index.md)：继续理解包、构建、调试、测试与发布中的 JavaScript 工程实践。

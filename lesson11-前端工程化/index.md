@@ -2,21 +2,27 @@
 domain: 工程化与质量
 title: 前端工程化
 stage: advanced
-status: outline
+status: complete
 description: 用规范、工具、自动化和平台能力提升研发一致性与反馈速度
 ---
 
 # Lesson 11 · 前端工程化
 
-本课聚焦项目如何稳定演进，覆盖目录边界、环境配置、代码规范、Monorepo、自动化和开发者体验。
+本课聚焦项目如何稳定演进，覆盖目录边界、配置、规范、Monorepo、自动化和开发者体验。重点是缩短可靠反馈回路，而不是为工具数量而工具化。
 
 ## 知识大纲
 
-- 项目结构、配置、环境、秘密和特性开关
-- ESLint、Prettier、Stylelint 与静态检查
-- 脚手架、代码生成、Git Hook 和质量门禁
-- Monorepo、任务图、缓存和包边界
-- 依赖升级、迁移、内部平台和研发效能
+- 项目与配置边界
+  - Domain/Feature/Layer、Public API、Dependency Direction、Module Boundary、Ownership
+  - Environment、Configuration、Secret、Feature Flag、Schema、Build-time/Runtime 与可观测配置
+- 质量与自动化
+  - Lint、Format、Type Check、Static Analysis、Code Generation、Template 与质量门禁
+  - 本地反馈、Pre-commit、CI、可跳过性、确定性与工具升级
+- 规模与演进
+  - Monorepo、Workspace、Task Graph、Cache、Affected、Remote Cache、Package Boundary 与版本策略
+  - Dependency Upgrade、Codemod、Strangler、Compatibility Layer、平台能力与技术债治理
+- 效能与治理
+  - Onboarding、Build/Test 时间、Flaky Rate、Review Lead Time、认知负担与内开发者平台
 
 ## 文档地图
 
@@ -30,9 +36,14 @@ description: 用规范、工具、自动化和平台能力提升研发一致性�
 
 ## 适合层级
 
-- 中级前端应能维护完整工程链路；高级前端和平台工程师需要能治理 Monorepo、迁移与研发效能。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 具体打包器、测试和 CI/CD 分别放在专门课程。
 
+## 延伸方向
+
+- [Lesson 08 · Git 与工程协作](../lesson08-Git与工程协作/index.md)：将本地规范、评审和发布融入协作流程。
+- [Lesson 12 · 构建工具与编译](../lesson12-构建工具与编译/index.md)：深入 Module Graph、Bundler 和编译优化。
+- [Lesson 13 · 测试与质量保障](../lesson13-测试与质量保障/index.md)：建立分层测试和可靠质量门禁。

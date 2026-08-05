@@ -2,22 +2,28 @@
 domain: 浏览器与网络
 title: 浏览器与 Web API
 stage: foundation
-status: outline
+status: complete
 description: 理解浏览器架构、渲染、页面生命周期和常用平台能力
 ---
 
 # Lesson 06 · 浏览器与 Web API
 
-本课把 JavaScript 放回浏览器宿主环境中，连接导航、渲染、事件、存储、Worker 和调试工具。
+本课把 JavaScript 放回浏览器宿主环境中，连接导航、渲染、事件、存储、Worker 和调试工具。网络协议、性能指标、应用安全与框架抽象只在此建立浏览器侧前置，不重复展开。
 
 ## 知识大纲
 
-- 浏览器多进程架构、导航和安全隔离
-- HTML/CSS 解析、渲染流水线和合成
-- DOM、事件传播、观察器和页面生命周期
-- 存储、Cookie、缓存和权限
-- Service Worker、Web Worker、Web Components 与常用 Web API
-- DevTools、性能面板、内存和网络诊断
+- 宿主与页面模型
+  - Browser Process、Renderer、Site Isolation、Navigation、Document 与 Origin
+  - HTML Parsing、DOM、CSSOM、Style、Layout、Paint、Compositing 与 Rendering
+- 交互与生命周期
+  - DOM Tree、Event Target、Capture、Bubble、Delegation、Default Action 与 Custom Event
+  - Page Visibility、Page Lifecycle、BFCache、Observer 与资源清理
+- 数据与后台能力
+  - Cookie、Web Storage、IndexedDB、Cache API、Storage Quota 与 Permission
+  - Dedicated Worker、Shared Worker、Service Worker、Worklet、Message 与生命周期
+- 平台能力与诊断
+  - Fetch、URL、File、Clipboard、Notification、Media、Geolocation、Permission 与 Feature Detection
+  - Elements、Network、Sources、Performance、Memory、Application 与可复现排障
 
 ## 文档地图
 
@@ -32,9 +38,14 @@ description: 理解浏览器架构、渲染、页面生命周期和常用平台�
 
 ## 适合层级
 
-- 初级前端掌握 DOM、事件、存储和基础渲染即可；中高级前端需要能用浏览器机制定位性能与兼容问题。
+- 这是基础，必掌握。
 
 ## 课程边界
 
 - 网络协议、Web 性能和安全治理分别在独立课程深入。
 
+## 延伸方向
+
+- [Lesson 01 · 网络](../lesson01-网络/index.md)：理解浏览器请求背后的 DNS、HTTP、缓存与实时通信。
+- [Lesson 15 · Web 性能](../lesson15-Web性能/index.md)：继续测量 Core Web Vitals、长任务和资源加载。
+- [Lesson 16 · Web 安全与身份](../lesson16-Web安全与身份/index.md)：深入 Origin、CSP、Cookie 与权限的安全模型。
