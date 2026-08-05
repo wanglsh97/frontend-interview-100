@@ -2,13 +2,13 @@
 domain: AI 工程
 title: AI 应用工程
 stage: deep
-status: outline
+status: complete
 description: 将大语言模型能力转化为可控、可评测、可交付的产品体验
 ---
 
 # Lesson 29 · AI 应用工程
 
-本课覆盖 LLM 基础、模型 API、提示、结构化输出、工具调用、多模态、评测、安全、成本和 AI 前端交互。
+本课覆盖 LLM 基础、模型 API、提示、结构化输出、工具调用、多模态、评测、安全、成本和 AI 前端交互。模型输出具有概率性，生产质量来自约束、验证、可观测性与人类可理解的失败路径，而非单次 Prompt 成功。
 
 ## 知识大纲
 
@@ -33,9 +33,9 @@ description: 将大语言模型能力转化为可控、可评测、可交付的�
 
 ## 适合层级
 
-- 前端可先掌握模型 API 和流式 UI；AI/Agent 工程师需要系统掌握评测、安全、工具和成本治理。
+- 前端开发者：这是基础，必掌握。能够实现安全的模型调用、流式 UI、取消与错误反馈。
+- AI/Agent 工程师：需要系统掌握评测、安全、工具和成本治理。
 
 ## 课程边界
 
-- 知识检索与自主任务系统分别在 RAG 和 Agent 课程展开。
-
+- 知识检索与自主任务系统分别在 [Lesson 30](../lesson30-RAG/index.md) 与 [Lesson 31](../lesson31-Agent工程/index.md) 展开；模型服务基础连接 [Lesson 28](../lesson28-Python与自动化/index.md)。

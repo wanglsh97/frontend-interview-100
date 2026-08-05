@@ -2,13 +2,13 @@
 domain: DevOps 与云
 title: DevOps、云与可观测性
 stage: advanced
-status: outline
+status: complete
 description: 从命令行、容器和流水线走向云部署、观测和可靠性交付
 ---
 
 # Lesson 24 · DevOps、云与可观测性
 
-本课覆盖 Shell、Nginx、Docker、GitHub Actions、云服务、Kubernetes、发布策略和可观测性，让全栈应用能够稳定交付和运行。
+本课覆盖 Shell、Nginx、Docker、GitHub Actions、云服务、Kubernetes、发布策略和可观测性，让全栈应用能够稳定交付和运行。工具与云厂商会演进，但最小权限、可回滚发布、可观测信号和基于用户影响的可靠性目标是长期能力。
 
 ## 知识大纲
 
@@ -34,9 +34,9 @@ description: 从命令行、容器和流水线走向云部署、观测和可靠�
 
 ## 适合层级
 
-- 前端了解 CI/CD 和静态部署即可；全栈、Agent 和技术负责人需要掌握容器、云、观测和故障处理。
+- 前端开发者：这是基础，必掌握。能够读懂 CI、部署环境、日志与回滚信息，并安全交付静态或 SSR 应用。
+- 全栈、Agent 与技术负责人：需要掌握容器、云、观测、发布风险和故障处理。
 
 ## 课程边界
 
-- 深层分布式系统原理和数据一致性在系统设计课程展开。
-
+- 深层分布式系统原理和数据一致性在 [Lesson 26](../lesson26-系统设计与分布式系统/index.md) 展开；应用接口、身份与数据建模分别连接 [Lesson 19](../lesson19-API设计与后端基础/index.md)、[Lesson 16](../lesson16-Web安全与身份/index.md) 和 [Lesson 20](../lesson20-数据库与缓存/index.md)。

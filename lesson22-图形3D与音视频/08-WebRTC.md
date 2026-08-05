@@ -18,13 +18,15 @@ WebRTC 提供浏览器间实时媒体和数据通道，但信令、身份、房�
 
 ```js
 const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: true });
+const preview = document.querySelector('video');
+preview.muted = true;
+preview.autoplay = true;
 preview.srcObject = stream;
 ```
 
-在 HTTPS 页面中请求权限，测试允许、拒绝、无设备和权限撤销的状态。离开页面或关闭通话时停止 Track：`stream.getTracks().forEach(track => track.stop())`。
+在 HTTPS 页面中请求权限，测试允许、拒绝、无设备和权限撤销的状态。本地预览保持静音，避免触发 Autoplay 限制；离开页面或关闭通话时停止 Track：`stream.getTracks().forEach(track => track.stop())`。
 
 ## 参考资料
 
 - [MDN：WebRTC API](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)：理解媒体、连接、信令和数据通道。
 - [MDN：getUserMedia](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)：核对 Secure Context、权限和错误处理。
-

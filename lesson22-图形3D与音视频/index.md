@@ -2,7 +2,7 @@
 domain: 图形、音视频与可视化
 title: 图形、3D 与音视频
 stage: advanced
-status: outline
+status: complete
 description: 理解浏览器图形管线、3D 渲染、媒体处理、性能和实时通信
 ---
 
@@ -12,7 +12,7 @@ description: 理解浏览器图形管线、3D 渲染、媒体处理、性能和�
 
 ## 知识大纲
 
-- 像素、颜色、坐标、Canvas、SVG 和图像格式
+- 像素、颜色、坐标、Canvas 和图像格式
 - GPU 渲染管线、着色器、纹理、几何和矩阵
 - Three.js、场景、材质、光照、动画和资源
 - 音频、视频、容器、编解码、码率和流媒体

@@ -2,13 +2,13 @@
 domain: Node.js 与后端
 title: Python 与自动化
 stage: deep
-status: outline
+status: complete
 description: 用 Python 承担脚本、数据处理、API 和 AI 生态协作
 ---
 
 # Lesson 28 · Python 与自动化
 
-本课为全栈和 AI 方向补充 Python，覆盖语言基础、环境、脚本、数据处理、Web 服务和与前端系统的协作。
+本课为全栈和 AI 方向补充 Python，覆盖语言基础、环境、脚本、数据处理、Web 服务和与前端系统的协作。Python 的简洁语法不替代依赖锁定、输入校验、类型、测试与观测；脚本同样会进入生产风险边界。
 
 ## 知识大纲
 
@@ -32,9 +32,9 @@ description: 用 Python 承担脚本、数据处理、API 和 AI 生态协作
 
 ## 适合层级
 
-- 前端只需掌握脚本和 API 协作；全栈、数据和 Agent 工程师需要能维护 Python 服务与 AI 工具链。
+- 前端开发者：这是基础，必掌握。能够编写可复现脚本、消费 Python API，并维护安全的项目环境。
+- 全栈、数据与 Agent 工程师：需要能维护 Python 服务、任务和 AI 工具链。
 
 ## 课程边界
 
-- 机器学习理论、RAG 和 Agent 架构在后续课程展开。
-
+- 机器学习理论、RAG 和 Agent 架构在 [Lesson 29](../lesson29-AI应用工程/index.md)、[Lesson 30](../lesson30-RAG/index.md) 与 [Lesson 31](../lesson31-Agent工程/index.md) 展开。

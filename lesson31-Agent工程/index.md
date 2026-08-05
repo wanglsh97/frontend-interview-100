@@ -2,13 +2,13 @@
 domain: AI 工程
 title: Agent 工程
 stage: deep
-status: outline
+status: complete
 description: 构建具备工具、记忆、工作流、权限和可观测性的可控智能体系统
 ---
 
 # Lesson 31 · Agent 工程
 
-本课从 Agent 循环和工具契约出发，覆盖上下文、记忆、规划、工作流、多 Agent、权限、人工确认、评测和生产运行。
+本课从 Agent 循环和工具契约出发，覆盖上下文、记忆、规划、工作流、多 Agent、权限、人工确认、评测和生产运行。Agent 的自主性必须被范围、预算、权限、可中断状态和可审计轨迹约束；能执行不等于应被授权执行。
 
 ## 知识大纲
 
@@ -34,9 +34,9 @@ description: 构建具备工具、记忆、工作流、权限和可观测性的�
 
 ## 适合层级
 
-- AI 应用开发者先掌握工具调用和工作流；Agent 工程师需要系统掌握上下文、权限、可靠执行和评测。
+- AI 应用开发者：这是基础，必掌握。能够实现受限 Tool Calling、状态展示和人工确认。
+- Agent 工程师：需要系统掌握上下文、权限、可靠执行和评测。
 
 ## 课程边界
 
-- RAG 检索链路和通用分布式系统分别在前置课程展开。
-
+- RAG 检索链路和通用分布式系统分别在 [Lesson 30](../lesson30-RAG/index.md) 与 [Lesson 26](../lesson26-系统设计与分布式系统/index.md) 展开；模型 API、安全与评测基础见 [Lesson 29](../lesson29-AI应用工程/index.md)。

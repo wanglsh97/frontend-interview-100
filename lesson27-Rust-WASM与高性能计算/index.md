@@ -2,13 +2,13 @@
 domain: 前沿与未来
 title: Rust、WebAssembly 与高性能计算
 stage: deep
-status: outline
+status: complete
 description: 用 Rust 和 WebAssembly 扩展 Web、工具链与计算密集场景
 ---
 
 # Lesson 27 · Rust、WebAssembly 与高性能计算
 
-本课覆盖 Rust 所有权与并发基础、WebAssembly 执行模型、JavaScript 互操作和高性能工具链，服务于前端基础设施和计算场景。
+本课覆盖 Rust 所有权与并发基础、WebAssembly 执行模型、JavaScript 互操作和高性能工具链，服务于前端基础设施和计算场景。WASM 不是普遍的性能替代方案；性能、包体、调试、互操作与安全收益必须以真实工作负载测量。
 
 ## 知识大纲
 
@@ -32,9 +32,10 @@ description: 用 Rust 和 WebAssembly 扩展 Web、工具链与计算密集场�
 
 ## 适合层级
 
-- 普通前端了解 WASM 定位即可；基础设施、图形、音视频和高性能方向需要进一步掌握 Rust 与互操作。
+- 普通前端：这是基础，必掌握。能够判断 WASM 的适用边界、加载成本与 JavaScript 互操作风险。
+- 基础设施、图形、音视频与高性能工程师：需要进一步掌握 Rust、内存模型与互操作。
 
 ## 课程边界
 
 - 不以完整 Rust 后端开发为目标，重点是 Web 和前端工程的结合点。
-
+- 图形与媒体工作负载见 [Lesson 22](../lesson22-图形3D与音视频/index.md)，构建工具见 [Lesson 12](../lesson12-构建工具与编译/index.md)，系统性能与发布见 [Lesson 15](../lesson15-Web性能/index.md) 与 [Lesson 24](../lesson24-DevOps云与可观测性/index.md)。

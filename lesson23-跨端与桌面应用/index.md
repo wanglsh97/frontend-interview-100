@@ -2,13 +2,13 @@
 domain: 跨端与桌面
 title: 跨端与桌面应用
 stage: advanced
-status: outline
+status: complete
 description: 在 Web、移动、小程序和桌面之间复用能力并保留平台体验
 ---
 
 # Lesson 23 · 跨端与桌面应用
 
-本课比较 PWA、小程序、React Native、Flutter、Electron、Tauri 和 WebView 混合方案，重点是共享边界与平台差异。
+本课比较 PWA、小程序、React Native、Flutter、Electron、Tauri 和 WebView 混合方案，重点是共享边界与平台差异。跨端不是“一次编写、处处相同”：设备权限、输入方式、生命周期、分发与安全策略仍需在目标平台验证。
 
 ## 知识大纲
 
@@ -32,9 +32,10 @@ description: 在 Web、移动、小程序和桌面之间复用能力并保留平
 
 ## 适合层级
 
-- Web 前端了解 PWA 和 WebView 即可；跨端工程师至少深入掌握一种移动或桌面方案。
+- Web 前端：这是基础，必掌握。能够判断 PWA、WebView 与原生容器的边界，并处理离线、权限和发布差异。
+- 跨端工程师：至少深入掌握一种移动或桌面方案，以及对应的调试、签名与安全模型。
 
 ## 课程边界
 
 - 不教授完整原生平台开发，重点是前端技术向多端延伸的边界。
-
+- 图形、媒体和设备性能详见 [Lesson 22](../lesson22-图形3D与音视频/index.md)，部署与运行观测详见 [Lesson 24](../lesson24-DevOps云与可观测性/index.md)，应用安全基线详见 [Lesson 16](../lesson16-Web安全与身份/index.md)。
