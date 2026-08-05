@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识反方审查员"
+  short_description: "从反方视角系统审查知识内容，定位遗漏、错误、过时与结构风险"
+  default_prompt: "使用 $knowledge-reviewer 审查这份知识内容，找出遗漏、错误和结构问题并给出改进建议。"
