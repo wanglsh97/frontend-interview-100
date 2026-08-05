@@ -2,7 +2,7 @@
 domain: 前沿与未来
 title: 前沿 Web 与未来计算
 stage: deep
-status: outline
+status: complete
 description: 用标准成熟度和可逆实验跟踪下一代 Web、交互与计算平台
 ---
 
