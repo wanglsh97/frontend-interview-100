@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="以前端为起点，向全栈、跨端、云原生、图形与 AI 延伸的开放知识集。" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <title>前端面试 100 问 · 全域知识集</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230c2744%22/><path d=%22M14 20h36M14 32h25M14 44h17%22 stroke=%22%23d7ff68%22 stroke-width=%226%22 stroke-linecap=%22round%22/></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#question-list">跳到知识列表</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>前端面试 <b>100</b> 问</span>
+      </a>
+      <nav class="header-actions" aria-label="站点功能">
+        <a href="#atlas">知识图</a>
+        <a href="#library">知识集</a>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深色模式" title="切换主题">
+          <span aria-hidden="true">◐</span>
+        </button>
+        <a class="github-link" href="https://github.com/wanglsh97/frontend-interview-100" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend → Full-stack · Open Knowledge Atlas</p>
+          <h1 id="hero-title">不止准备下一场面试，<br /><em>也看见技术的下一站。</em></h1>
+          <p class="hero-intro">一份从 Web 基础出发，向工程、架构、全栈、跨端、云与 AI 持续生长的知识地图。先理清课程大纲，再逐步补充文本、Demo、流程图和参考资料。</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#library">开始复习 <span>↓</span></a>
+            <button class="secondary-button" id="random-hero" type="button">随机复习 <span>↗</span></button>
+          </div>
+        </div>
+        <aside class="hero-index" aria-label="知识集概览">
+          <div class="index-heading"><span>当前知识坐标</span><span id="updated-at">持续更新</span></div>
+          <dl>
+            <div><dt id="stat-questions">—</dt><dd>知识主题</dd></div>
+            <div><dt id="stat-domains">—</dt><dd>知识领域</dd></div>
+            <div><dt id="stat-progress">0%</dt><dd>复习进度</dd></div>
+          </dl>
+          <div class="level-legend" aria-label="知识层级">
+            <span><i class="dot foundation"></i>基础</span>
+            <span><i class="dot advanced"></i>进阶</span>
+            <span><i class="dot deep"></i>深入</span>
+          </div>
+          <p>“100” 是起点，不是上限。</p>
+        </aside>
+      </section>
+
+      <section class="atlas-section" id="atlas" aria-labelledby="atlas-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Knowledge Atlas / 知识大纲图</p>
+            <h2 id="atlas-title">沿五条轨道，建立技术坐标</h2>
+          </div>
+          <p>点击轨道选择知识层级，点击节点筛选领域。地图会随内容持续生长。</p>
+        </div>
+        <div class="atlas-shell">
+          <div class="atlas-canvas" id="atlas-canvas" role="group" aria-label="交互式前端知识大纲图"></div>
+          <div class="atlas-detail" id="atlas-detail" aria-live="polite">
+            <span class="atlas-code">MAP / ALL</span>
+            <h3>前端全域知识</h3>
+            <p>从浏览器中的一行代码出发，逐步连接产品、服务、基础设施与智能系统。</p>
+            <button type="button" id="atlas-view">查看全部知识点 →</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="library-section" id="library" aria-labelledby="library-title">
+        <div class="section-heading library-heading">
+          <div>
+            <p class="eyebrow">Review Library / 复习知识集</p>
+            <h2 id="library-title">今天从哪里开始？</h2>
+          </div>
+          <div class="progress-summary" aria-label="复习进度">
+            <span><b id="done-count">0</b> / <span id="total-count">0</span> 已复习</span>
+            <div class="progress-track"><i id="progress-bar"></i></div>
+          </div>
+        </div>
+
+        <div class="toolbar" aria-label="知识筛选工具">
+          <label class="search-box" for="search-input">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="搜索知识主题、说明或领域…" autocomplete="off" />
+            <kbd>⌘ K</kbd>
+          </label>
+          <button class="tool-button" id="random-button" type="button">随机复习</button>
+          <button class="tool-button" id="clear-progress" type="button">重置进度</button>
+        </div>
+
+        <div class="level-tabs" id="level-tabs" role="tablist" aria-label="按知识层级筛选">
+          <button class="active" type="button" role="tab" data-level="all" aria-selected="true">全部层级</button>
+          <button type="button" role="tab" data-level="foundation" aria-selected="false"><i></i>基础</button>
+          <button type="button" role="tab" data-level="advanced" aria-selected="false"><i></i>进阶</button>
+          <button type="button" role="tab" data-level="deep" aria-selected="false"><i></i>深入</button>
+        </div>
+
+        <div class="domain-filter" id="domain-filter" aria-label="按知识领域筛选"></div>
+
+        <div class="result-meta">
+          <p><b id="result-count">0</b> 个匹配主题</p>
+          <button type="button" id="expand-all">展开全部</button>
+        </div>
+
+        <div class="question-list" id="question-list" aria-live="polite">
+          <div class="loading-state"><i></i><span>正在展开知识地图…</span></div>
+        </div>
+      </section>
+
+      <section class="principles" aria-label="知识集原则">
+        <p class="eyebrow">How to use / 使用原则</p>
+        <div class="principle-grid">
+          <article><span>01</span><h3>先定位，再深入</h3><p>用大纲确认知识边界，把陌生词变成下一步学习线索。</p></article>
+          <article><span>02</span><h3>能连接，才算掌握</h3><p>理解知识之间的前置、关联和应用边界，再用 Demo 验证关键概念。</p></article>
+          <article><span>03</span><h3>持续连接真实项目</h3><p>知识点不是终点，把它与做过的决策、故障和权衡联系起来。</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><b>前端面试 100 问</b></div>
+      <p>开放、可扩展的前端全域知识集 · 内容以 Markdown 驱动</p>
+      <a href="https://github.com/wanglsh97/frontend-interview-100" target="_blank" rel="noreferrer">参与完善 ↗</a>
+    </footer>
+
+    <dialog class="interview-dialog" id="interview-dialog">
+      <form method="dialog"><button class="dialog-close" value="close" aria-label="关闭">×</button></form>
+      <p class="eyebrow" id="dialog-meta">随机复习</p>
+      <h2 id="dialog-question"></h2>
+      <button class="reveal-button" id="reveal-answer" type="button">显示知识点</button>
+      <ul id="dialog-points" hidden></ul>
+      <div class="dialog-actions">
+        <button id="dialog-done" type="button">标记已复习</button>
+        <button id="dialog-next" type="button">下一个主题 →</button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
