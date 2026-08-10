@@ -14,7 +14,7 @@ description: 建立 JavaScript 语言、对象模型、异步和模块系统的�
 
 - 语言运行模型
   - Primitive、Reference、Equality、Coercion、Expression 与严格模式
-  - Lexical Scope、Closure、Execution Context、`this`、Call Stack 与内存边界
+  - Lexical Scope、闭包、Execution Context、`this`、Call Stack 与内存边界
 - 数据与抽象
   - Object、Prototype、Class、Property Descriptor、`Map`、`Set` 与 Weak Collection
   - Function、Higher-order Function、Iterator、Generator、Iterable 与函数式组合

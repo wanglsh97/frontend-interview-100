@@ -1,11 +1,11 @@
 ---
 title: 作用域、闭包与 this
-description: Lexical Scope、Execution Context、Closure、this 与调用方式之间的关系
+description: 词法作用域、执行上下文、闭包、this 与调用方式之间的关系
 ---
 
 # 作用域、闭包与 this
 
-Scope 决定名字在源码哪个位置可见，Closure 让函数保留创建时的 Lexical Environment，`this` 则由函数的调用方式决定。三者常同时出现，但不是同一个机制。
+作用域决定名字在源码哪个位置可见，闭包让函数保留创建时可访问的词法环境，`this` 则由函数的调用方式决定。三者常同时出现，但不是同一个机制。
 
 ## Lexical Scope 与绑定
 
@@ -34,9 +34,11 @@ sequenceDiagram
 
 递归、无限同步循环或过深嵌套会耗尽 Stack 或阻塞 Host；异步 Callback 不会“保持原 Call Stack”，而是在之后新的 Job 中执行。
 
-## Closure
+## 闭包
 
-Function 创建时会关联其外层 Lexical Environment。即使外层 Function 已返回，只要内部 Function 仍可达，相关 Binding 仍可能存活。
+闭包不是一种特殊的函数写法，而是“函数 + 它创建时能够访问的外层词法环境”形成的组合。函数定义在某个作用域中时，会记住这条外层作用域链；即使外层函数已经返回，只要内部函数仍然可达，它需要访问的变量就可能继续存活。
+
+因此，下面的 `next` 虽然在 `createCounter` 返回之后才被调用，但仍然可以读写 `count`。`count` 不能从外部直接访问，这也是闭包常被用来封装状态的原因。
 
 ```js
 function createCounter() {
@@ -48,7 +50,9 @@ const next = createCounter();
 console.log(next(), next()); // 1 2
 ```
 
-Closure 适合封装状态、Callback 和 Function Factory，但不是“自动私有化”或“必然内存泄漏”。泄漏发生在不再需要的 Closure 仍被长期引用，例如未移除 Listener、Timer 或 Cache Entry。
+闭包适合封装状态、回调函数和函数工厂，但不是“自动私有化”或“必然内存泄漏”。只有当不再需要的闭包仍被长期引用，例如未移除的事件监听器、定时器或缓存条目，才可能造成内存长期占用。
+
+闭包的关键不在于外层函数是否返回，而在于外层变量是否仍被内部函数使用，以及这个内部函数是否仍然可达。如果没有任何可达对象需要这些变量，JavaScript 引擎仍可以回收它们。
 
 ## `this` 与调用方式
 
@@ -67,9 +71,9 @@ console.log(greet.call({ name: 'Grace' })); // Grace
 console.log(user.later()()); // Ada
 ```
 
-Method 被提取、作为 Callback 传递或 Destructuring 后，Receiver 可能丢失；这不是 Closure 问题，应选择 Arrow Wrapper、`bind` 或明确参数传递。
+Method 被提取、作为 Callback 传递或 Destructuring 后，Receiver 可能丢失；这不是闭包问题，应选择 Arrow Wrapper、`bind` 或明确参数传递。
 
-## Demo：比较 Scope、Closure 与 this
+## Demo：比较作用域、闭包与 this
 
 保存为 `scope-demo.js` 后执行：
 
@@ -87,7 +91,7 @@ console.log(reader.call({ name: 'Ada' }, 'JavaScript'));
 console.log(reader('JavaScript'));
 ```
 
-两次输出的 `prefix` 都来自 Closure，但 `this` 只因 Call Expression 不同而变化。把内部 Function 改成 Arrow Function 后再比较 `call()` 的效果。
+两次输出的 `prefix` 都来自闭包，但 `this` 只因调用形式不同而变化。把内部 Function 改成 Arrow Function 后再比较 `call()` 的效果。
 
 ## 实践边界
 
@@ -104,5 +108,5 @@ console.log(reader('JavaScript'));
 ## 参考资料
 
 - [ECMAScript Language Specification](https://tc39.es/ecma262/)：查阅 Lexical Environment、Execution Context 与 `this` Binding 的规范模型。
-- [MDN：Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures)：理解 Closure 的创建、用途和常见误解。
+- [MDN：闭包](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures)：理解闭包的创建、用途和常见误解。
 - [MDN：this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)：按 Call Form 理解 `this` 的绑定规则。
